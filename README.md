@@ -60,7 +60,23 @@ The coverage model tracks the defined verification scenarios and combinations of
 
 **Reported Functional Coverage: 100%**
 
-## 6. Tools and Technologies
+![SRAM Functional Coverage](Results/functional_coverage.png)
+
+## 6. Simulation Results
+
+The SystemVerilog testbench executed a total of 122 transactions.
+
+| Result | Count |
+|---|---:|
+| Total Transactions | 122 |
+| Passed | 122 |
+| Failed | 0 |
+
+**Simulation Status: PASSED**
+
+Detailed simulation output is available in `Results/full_simulation_log.txt`.
+
+## 7. Tools and Technologies
 
 - SystemVerilog
 - QuestaSim
@@ -68,8 +84,10 @@ The coverage model tracks the defined verification scenarios and combinations of
 - Object-Oriented Testbench Architecture
 - Mailboxes and Virtual Interfaces
 
-## 7. Project Outcome
+## 8. Project Outcome
 
 Successfully implemented a 16 × 8 synchronous SRAM design and developed a modular SystemVerilog verification environment.
 
-The verification environment was used to exercise memory operations, reset conditions, boundary cases and different data patterns, achieving 100% reported functional coverage for the defined coverage model.
+The verification environment exercised memory operations, reset conditions, boundary cases and different data patterns.
+
+The simulation completed with **122 passed transactions and zero failures**, achieving **100% reported functional coverage**.
